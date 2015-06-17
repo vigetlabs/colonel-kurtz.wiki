@@ -16,7 +16,7 @@ Colonel Kurtz uses the [semver](https://github.com/npm/node-semver) style of rel
 
 ## The Release process
 
-1) Send out a release candidate, verify changes
-2) Making sure the changelog is up to date
-3) Tagging the release in Git (https://github.com/vigetlabs/colonel-kurtz/releases)
-4) Deploying the change to the Node Package Manager (npmjs.org)
+1. Send out a release candidate, verify changes
+2. Making sure the changelog is up to date
+3. Tagging the release in Git (https://github.com/vigetlabs/colonel-kurtz/releases)
+4. Deploying the change to the Node Package Manager (npmjs.org)
